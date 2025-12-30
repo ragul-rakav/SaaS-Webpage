@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PlayeX</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<input type="checkbox" id="theme-toggle" hidden>
+
+<div class="site">
+
+<header class="header">
+  <div class="wrap">
+    <div class="brand">
+      <img src="https://img.icons8.com/?size=100&id=IOCQZ9xhxVbg&format=gif&color=f7f7f7">
+      <span>PlayeX</span>
+    </div>
+
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <label for="theme-toggle" class="theme-btn">
+      <img class="icon-light" src="https://img.icons8.com/?size=48&id=Hwom08A3Vybf&format=png">
+      <img class="icon-dark" src="https://img.icons8.com/?size=60&id=U27SJcB2JedN&format=gif&color=f7f7f7">
+    </label>
+  </div>
+</header>
+
+<main id="home">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>AI that builds<br>games with you</h1>
+      <p>
+        PlayeX turns ideas into playable worlds. Describe mechanics, visuals,
+        or moods — the engine assembles the game logic instantly.
+      </p>
+
+      <div class="actions">
+        <button class="primary">Start creating</button>
+        <button class="ghost">View demo</button>
+      </div>
+    </div>
+
+    <div class="preview">
+      <img src="https://picsum.photos/900/600?random=12">
+    </div>
+  </div>
+</section>
+
+<section id="features" class="features">
+  <div class="wrap grid-3">
+    <div class="card">
+      <h3>Prompt to Play</h3>
+      <p>Natural language becomes mechanics, rules, and flow.</p>
+    </div>
+    <div class="card">
+      <h3>Adaptive Worlds</h3>
+      <p>Levels evolve based on player behavior and intent.</p>
+    </div>
+    <div class="card">
+      <h3>Instant Iteration</h3>
+      <p>Change difficulty, art style, or physics in real time.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="pricing">
+  <div class="wrap">
+    <h2>Pricing</h2>
+
+    <div class="grid-3">
+      <div class="price">
+        <h4>Starter</h4>
+        <span>$0</span>
+        <p>Basic generation</p>
+        <button>Try free</button>
+      </div>
+
+      <div class="price featured">
+        <h4>Creator</h4>
+        <span>$19</span>
+        <p>Advanced AI logic</p>
+        <button>Get started</button>
+      </div>
+
+      <div class="price">
+        <h4>Studio</h4>
+        <span>$49</span>
+        <p>Teams & exports</p>
+        <button>Contact sales</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h3>Build faster. Play sooner.</h3>
+    <p>PlayeX is clarity for game creators.</p>
+  </div>
+</section>
+
+</main>
+</div>
+</body>
+</html>
